@@ -1,0 +1,470 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:2:1-59:12
+INJECTED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:2:1-59:12
+INJECTED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:2:1-59:12
+INJECTED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:2:1-59:12
+MERGED from [io.coil-kt:coil-video:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\0f237a8cb8236ead407c980b5150190b\transformed\coil-video-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.media3:media3-ui:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\6c0f64d2269078861127f88786b05b94\transformed\media3-ui-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-extractor:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\eb10d6ebe37bacf639df912e5b2c3b7c\transformed\media3-extractor-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-container:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\7f85c868bd3216f37181a09fe80dd82b\transformed\media3-container-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-datasource:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\a0cb4cbebc6b5d6502f0991cad57953e\transformed\media3-datasource-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-decoder:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\89ef71c4d2a9c1ed9e0d6a29a8a60571\transformed\media3-decoder-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-database:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\87c2b7d50de0605254326bd7bb76e6bb\transformed\media3-database-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-common:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\6dfd68dd6c33f7c93bdc2d92c539851d\transformed\media3-common-1.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-exoplayer-hls:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\19fc77a19bb18cafbf63db8fc8dc2e2c\transformed\media3-exoplayer-hls-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-exoplayer-rtsp:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\39836a368bfffeede5c2d04ec0cc2746\transformed\media3-exoplayer-rtsp-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\a8351110c6fc7086323ffedddc5ec07c\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media:media:1.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\8b5c69fe79c98e014a1818bbfeb6380a\transformed\media-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\3a42bec46f8cc8b0041b22d65baedf1d\transformed\recyclerview-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\002399ea56f09d9e9c7a5c40f55b2044\transformed\navigation-common-2.8.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\b8375a3311a2d140c2649c6ae8051b39\transformed\navigation-runtime-2.8.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\38781da8774bd97effcd5f7a77f29c54\transformed\navigation-common-ktx-2.8.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\3fe85a896daf4b6b0e18293e295b3371\transformed\navigation-runtime-ktx-2.8.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\84a942749ec78aa32eef0c25b3191540\transformed\navigation-compose-2.8.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\fad05b3c83f154a62dd54e8ccd39a94f\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil-compose:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\099c59b22ad4dbe5b8ffc0a36412fc12\transformed\coil-compose-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\412ae8dd58bb1451ae101aee41bcccf3\transformed\coil-compose-base-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\b860fb1f1b7693bc7af6680b9ce244e0\transformed\coil-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\d3c202d84fdad984c261ea2ac8d37300\transformed\coil-base-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\fa26043bea064e219ba378567a1c893d\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\c330de506997f230c6d66055a59a2461\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\1a7d73a1a535c2d731cff63763b8cd13\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\0d9e7971b70dcb1dcc29f6a301ec3bd0\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\647dea31fa59dccd56d848a5ab669237\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\62b9d8f616e292ad455c65363a1711ae\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\b8f95b882906bde1feaf722824642813\transformed\ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\a7c3769405fd6aab493f200bf1949486\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\589bf940471da59b901670adcdcb9132\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\6e799cd11f69e29ee7d7ccacc11137dd\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\18e8236ee825b735547b3debdd67e1dc\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\e2e6f0ce748cdb4825712b3485bcd4fa\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\8315843d48ed7d778615329894e2a9a4\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\87c0ba5fe6beb96feb28f06fa9c5049d\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\f5aa8666112245abad987e26f9d142e7\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\27265c69044c65b471d402b7cbc69065\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\pobor\.gradle\caches\8.13\transforms\f0055e23ca105d5bc3cedf403cd674ef\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\pobor\.gradle\caches\8.13\transforms\6565c210050ec7accc315e9e1df9e8d1\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\b973693eda8f3161fc3a0c4dab64638c\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\d5c03a5b835b56813ec24fe1af42624c\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\15649417eeb94c80c40d080a74f8b984\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\305c5ad812c46fbce1173b2c67b7125a\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\fae09b530c47e28f18566358446e8412\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\9cd5728c69fd4de02ff4f682239be074\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\c87764e7951e9b9ccdac6be4ebd49d85\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\pobor\.gradle\caches\8.13\transforms\c2ea95120035ed2dcece4fe250df4b75\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\c34867a4c3b9a82ad1eded7b33cc1e3f\transformed\material-icons-extended-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\6d06c078869ed4840e50d039dbfca214\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\b326c0f855cc8b4f997abcbe66e23a33\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\9bae697888a71377e443d811872616f7\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\pobor\.gradle\caches\8.13\transforms\fc40fa5cec207be9324ebc49ab544011\transformed\activity-compose-1.9.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\pobor\.gradle\caches\8.13\transforms\c564abf69ffb5e98df5f1cf340102013\transformed\activity-ktx-1.9.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\pobor\.gradle\caches\8.13\transforms\bf653c1236362d88522b4caf3fdd214f\transformed\activity-1.9.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\pobor\.gradle\caches\8.13\transforms\b7532a8ccbede2a5fb042362ca28bcdc\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\pobor\.gradle\caches\8.13\transforms\df8409d4a68acdde3b20f1d8f0850304\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\pobor\.gradle\caches\8.13\transforms\3d162d99b21ba41f89f6e3d4782f57f3\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\pobor\.gradle\caches\8.13\transforms\185fe89efa66ea12112cf74aa7e597e7\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\pobor\.gradle\caches\8.13\transforms\10cc7dc82727e2fb06a231173e1735c9\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\pobor\.gradle\caches\8.13\transforms\8888314ae2341f009e3103bc62d697b6\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\pobor\.gradle\caches\8.13\transforms\aeb1cd93ea2259d3e04aa9d04bfa1edc\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\0707007cc751f12ec0660ede6a08f1c0\transformed\core-ktx-1.15.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\95d46c7c7d719eff6cd4ccf84267b28a\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\d5d5fd4290fac595f82f20669a5fe817\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\pobor\.gradle\caches\8.13\transforms\2e7a574e59243a21dde3489883cc81c0\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\pobor\.gradle\caches\8.13\transforms\b18e54bb94a71911de11a59911175d02\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\pobor\.gradle\caches\8.13\transforms\2fafa018a10df9d28b877324679cbad6\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\pobor\.gradle\caches\8.13\transforms\4c0b6447ef541635cd84858157e7bacf\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] C:\Users\pobor\.gradle\caches\8.13\transforms\7a85a430af973ada9a9f88ddf7d98092\transformed\exifinterface-1.3.7\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\pobor\.gradle\caches\8.13\transforms\c5885dc6874c279f9e21f1dd2c07b48f\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\pobor\.gradle\caches\8.13\transforms\4cff605e91dec7a109e190db6723c2f1\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:6:5-67
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:6:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:7:5-79
+MERGED from [androidx.media3:media3-common:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\6dfd68dd6c33f7c93bdc2d92c539851d\transformed\media3-common-1.5.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-common:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\6dfd68dd6c33f7c93bdc2d92c539851d\transformed\media3-common-1.5.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\a8351110c6fc7086323ffedddc5ec07c\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\a8351110c6fc7086323ffedddc5ec07c\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:7:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:8:5-76
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:8:22-73
+uses-permission#android.permission.CHANGE_WIFI_MULTICAST_STATE
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:9:5-86
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:9:22-83
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:12:5-77
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:12:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:13:5-87
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:13:22-84
+uses-permission#android.permission.WAKE_LOCK
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:14:5-68
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:14:22-65
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:15:5-77
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:15:22-74
+uses-permission#android.permission.READ_MEDIA_VIDEO
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:18:5-75
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:18:22-72
+uses-permission#android.permission.READ_MEDIA_AUDIO
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:19:5-75
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:19:22-72
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:20:5-76
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:20:22-73
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:21:5-23:38
+	android:maxSdkVersion
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:23:9-35
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:22:9-64
+uses-permission#android.permission.MANAGE_EXTERNAL_STORAGE
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:26:5-28:40
+	tools:ignore
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:28:9-37
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:27:9-66
+application
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:30:5-57:19
+INJECTED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:30:5-57:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\87c0ba5fe6beb96feb28f06fa9c5049d\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\87c0ba5fe6beb96feb28f06fa9c5049d\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\f5aa8666112245abad987e26f9d142e7\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\f5aa8666112245abad987e26f9d142e7\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\9bae697888a71377e443d811872616f7\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\9bae697888a71377e443d811872616f7\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\pobor\.gradle\caches\8.13\transforms\b18e54bb94a71911de11a59911175d02\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\pobor\.gradle\caches\8.13\transforms\b18e54bb94a71911de11a59911175d02\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\pobor\.gradle\caches\8.13\transforms\4c0b6447ef541635cd84858157e7bacf\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\pobor\.gradle\caches\8.13\transforms\4c0b6447ef541635cd84858157e7bacf\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:36:9-35
+	android:label
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:34:9-41
+	android:roundIcon
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:35:9-48
+	tools:targetApi
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:38:9-29
+	android:icon
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:33:9-43
+	android:allowBackup
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:32:9-36
+	android:theme
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:37:9-48
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:31:9-38
+activity#com.nearserver.app.MainActivity
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:40:9-49:20
+	android:label
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:43:13-45
+	android:exported
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:42:13-36
+	android:theme
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:44:13-52
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:41:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:45:13-48:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:46:17-69
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:46:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:47:17-77
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:47:27-74
+service#com.nearserver.app.server.StreamingService
+ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:52:9-55:56
+	android:exported
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:54:13-37
+	android:foregroundServiceType
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:55:13-53
+	android:name
+		ADDED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml:53:13-52
+uses-sdk
+INJECTED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml
+MERGED from [io.coil-kt:coil-video:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\0f237a8cb8236ead407c980b5150190b\transformed\coil-video-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-video:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\0f237a8cb8236ead407c980b5150190b\transformed\coil-video-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.media3:media3-ui:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\6c0f64d2269078861127f88786b05b94\transformed\media3-ui-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-ui:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\6c0f64d2269078861127f88786b05b94\transformed\media3-ui-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\eb10d6ebe37bacf639df912e5b2c3b7c\transformed\media3-extractor-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\eb10d6ebe37bacf639df912e5b2c3b7c\transformed\media3-extractor-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\7f85c868bd3216f37181a09fe80dd82b\transformed\media3-container-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\7f85c868bd3216f37181a09fe80dd82b\transformed\media3-container-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\a0cb4cbebc6b5d6502f0991cad57953e\transformed\media3-datasource-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\a0cb4cbebc6b5d6502f0991cad57953e\transformed\media3-datasource-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\89ef71c4d2a9c1ed9e0d6a29a8a60571\transformed\media3-decoder-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\89ef71c4d2a9c1ed9e0d6a29a8a60571\transformed\media3-decoder-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\87c2b7d50de0605254326bd7bb76e6bb\transformed\media3-database-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\87c2b7d50de0605254326bd7bb76e6bb\transformed\media3-database-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\6dfd68dd6c33f7c93bdc2d92c539851d\transformed\media3-common-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\6dfd68dd6c33f7c93bdc2d92c539851d\transformed\media3-common-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-hls:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\19fc77a19bb18cafbf63db8fc8dc2e2c\transformed\media3-exoplayer-hls-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-hls:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\19fc77a19bb18cafbf63db8fc8dc2e2c\transformed\media3-exoplayer-hls-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-rtsp:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\39836a368bfffeede5c2d04ec0cc2746\transformed\media3-exoplayer-rtsp-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-rtsp:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\39836a368bfffeede5c2d04ec0cc2746\transformed\media3-exoplayer-rtsp-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\a8351110c6fc7086323ffedddc5ec07c\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\Users\pobor\.gradle\caches\8.13\transforms\a8351110c6fc7086323ffedddc5ec07c\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\8b5c69fe79c98e014a1818bbfeb6380a\transformed\media-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.media:media:1.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\8b5c69fe79c98e014a1818bbfeb6380a\transformed\media-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\3a42bec46f8cc8b0041b22d65baedf1d\transformed\recyclerview-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\3a42bec46f8cc8b0041b22d65baedf1d\transformed\recyclerview-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\002399ea56f09d9e9c7a5c40f55b2044\transformed\navigation-common-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\002399ea56f09d9e9c7a5c40f55b2044\transformed\navigation-common-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\b8375a3311a2d140c2649c6ae8051b39\transformed\navigation-runtime-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\b8375a3311a2d140c2649c6ae8051b39\transformed\navigation-runtime-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\38781da8774bd97effcd5f7a77f29c54\transformed\navigation-common-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\38781da8774bd97effcd5f7a77f29c54\transformed\navigation-common-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\3fe85a896daf4b6b0e18293e295b3371\transformed\navigation-runtime-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\3fe85a896daf4b6b0e18293e295b3371\transformed\navigation-runtime-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\84a942749ec78aa32eef0c25b3191540\transformed\navigation-compose-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] C:\Users\pobor\.gradle\caches\8.13\transforms\84a942749ec78aa32eef0c25b3191540\transformed\navigation-compose-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\fad05b3c83f154a62dd54e8ccd39a94f\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\fad05b3c83f154a62dd54e8ccd39a94f\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\099c59b22ad4dbe5b8ffc0a36412fc12\transformed\coil-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\099c59b22ad4dbe5b8ffc0a36412fc12\transformed\coil-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\412ae8dd58bb1451ae101aee41bcccf3\transformed\coil-compose-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\412ae8dd58bb1451ae101aee41bcccf3\transformed\coil-compose-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\b860fb1f1b7693bc7af6680b9ce244e0\transformed\coil-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\b860fb1f1b7693bc7af6680b9ce244e0\transformed\coil-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\d3c202d84fdad984c261ea2ac8d37300\transformed\coil-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] C:\Users\pobor\.gradle\caches\8.13\transforms\d3c202d84fdad984c261ea2ac8d37300\transformed\coil-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\fa26043bea064e219ba378567a1c893d\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\fa26043bea064e219ba378567a1c893d\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\c330de506997f230c6d66055a59a2461\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\c330de506997f230c6d66055a59a2461\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\1a7d73a1a535c2d731cff63763b8cd13\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\1a7d73a1a535c2d731cff63763b8cd13\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\0d9e7971b70dcb1dcc29f6a301ec3bd0\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\0d9e7971b70dcb1dcc29f6a301ec3bd0\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\647dea31fa59dccd56d848a5ab669237\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\647dea31fa59dccd56d848a5ab669237\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\62b9d8f616e292ad455c65363a1711ae\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\62b9d8f616e292ad455c65363a1711ae\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\b8f95b882906bde1feaf722824642813\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\b8f95b882906bde1feaf722824642813\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\a7c3769405fd6aab493f200bf1949486\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\a7c3769405fd6aab493f200bf1949486\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\589bf940471da59b901670adcdcb9132\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\589bf940471da59b901670adcdcb9132\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\6e799cd11f69e29ee7d7ccacc11137dd\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\6e799cd11f69e29ee7d7ccacc11137dd\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\18e8236ee825b735547b3debdd67e1dc\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\18e8236ee825b735547b3debdd67e1dc\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\e2e6f0ce748cdb4825712b3485bcd4fa\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\e2e6f0ce748cdb4825712b3485bcd4fa\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\8315843d48ed7d778615329894e2a9a4\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\8315843d48ed7d778615329894e2a9a4\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\87c0ba5fe6beb96feb28f06fa9c5049d\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\87c0ba5fe6beb96feb28f06fa9c5049d\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\f5aa8666112245abad987e26f9d142e7\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\f5aa8666112245abad987e26f9d142e7\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\27265c69044c65b471d402b7cbc69065\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\27265c69044c65b471d402b7cbc69065\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\pobor\.gradle\caches\8.13\transforms\f0055e23ca105d5bc3cedf403cd674ef\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\pobor\.gradle\caches\8.13\transforms\f0055e23ca105d5bc3cedf403cd674ef\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\pobor\.gradle\caches\8.13\transforms\6565c210050ec7accc315e9e1df9e8d1\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\pobor\.gradle\caches\8.13\transforms\6565c210050ec7accc315e9e1df9e8d1\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\b973693eda8f3161fc3a0c4dab64638c\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\b973693eda8f3161fc3a0c4dab64638c\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\d5c03a5b835b56813ec24fe1af42624c\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\d5c03a5b835b56813ec24fe1af42624c\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\15649417eeb94c80c40d080a74f8b984\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\15649417eeb94c80c40d080a74f8b984\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\305c5ad812c46fbce1173b2c67b7125a\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\305c5ad812c46fbce1173b2c67b7125a\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\fae09b530c47e28f18566358446e8412\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\fae09b530c47e28f18566358446e8412\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\9cd5728c69fd4de02ff4f682239be074\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\9cd5728c69fd4de02ff4f682239be074\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\c87764e7951e9b9ccdac6be4ebd49d85\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\c87764e7951e9b9ccdac6be4ebd49d85\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\pobor\.gradle\caches\8.13\transforms\c2ea95120035ed2dcece4fe250df4b75\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\pobor\.gradle\caches\8.13\transforms\c2ea95120035ed2dcece4fe250df4b75\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\c34867a4c3b9a82ad1eded7b33cc1e3f\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\c34867a4c3b9a82ad1eded7b33cc1e3f\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\6d06c078869ed4840e50d039dbfca214\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\6d06c078869ed4840e50d039dbfca214\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\b326c0f855cc8b4f997abcbe66e23a33\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\b326c0f855cc8b4f997abcbe66e23a33\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\9bae697888a71377e443d811872616f7\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\9bae697888a71377e443d811872616f7\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\pobor\.gradle\caches\8.13\transforms\fc40fa5cec207be9324ebc49ab544011\transformed\activity-compose-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\pobor\.gradle\caches\8.13\transforms\fc40fa5cec207be9324ebc49ab544011\transformed\activity-compose-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\pobor\.gradle\caches\8.13\transforms\c564abf69ffb5e98df5f1cf340102013\transformed\activity-ktx-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\pobor\.gradle\caches\8.13\transforms\c564abf69ffb5e98df5f1cf340102013\transformed\activity-ktx-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\pobor\.gradle\caches\8.13\transforms\bf653c1236362d88522b4caf3fdd214f\transformed\activity-1.9.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\pobor\.gradle\caches\8.13\transforms\bf653c1236362d88522b4caf3fdd214f\transformed\activity-1.9.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\pobor\.gradle\caches\8.13\transforms\b7532a8ccbede2a5fb042362ca28bcdc\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\pobor\.gradle\caches\8.13\transforms\b7532a8ccbede2a5fb042362ca28bcdc\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\pobor\.gradle\caches\8.13\transforms\df8409d4a68acdde3b20f1d8f0850304\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\pobor\.gradle\caches\8.13\transforms\df8409d4a68acdde3b20f1d8f0850304\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\pobor\.gradle\caches\8.13\transforms\3d162d99b21ba41f89f6e3d4782f57f3\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\pobor\.gradle\caches\8.13\transforms\3d162d99b21ba41f89f6e3d4782f57f3\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\pobor\.gradle\caches\8.13\transforms\185fe89efa66ea12112cf74aa7e597e7\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\pobor\.gradle\caches\8.13\transforms\185fe89efa66ea12112cf74aa7e597e7\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\pobor\.gradle\caches\8.13\transforms\10cc7dc82727e2fb06a231173e1735c9\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\pobor\.gradle\caches\8.13\transforms\10cc7dc82727e2fb06a231173e1735c9\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\pobor\.gradle\caches\8.13\transforms\8888314ae2341f009e3103bc62d697b6\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\pobor\.gradle\caches\8.13\transforms\8888314ae2341f009e3103bc62d697b6\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\pobor\.gradle\caches\8.13\transforms\aeb1cd93ea2259d3e04aa9d04bfa1edc\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\pobor\.gradle\caches\8.13\transforms\aeb1cd93ea2259d3e04aa9d04bfa1edc\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\0707007cc751f12ec0660ede6a08f1c0\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\0707007cc751f12ec0660ede6a08f1c0\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\95d46c7c7d719eff6cd4ccf84267b28a\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\95d46c7c7d719eff6cd4ccf84267b28a\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\d5d5fd4290fac595f82f20669a5fe817\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\d5d5fd4290fac595f82f20669a5fe817\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\pobor\.gradle\caches\8.13\transforms\2e7a574e59243a21dde3489883cc81c0\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\pobor\.gradle\caches\8.13\transforms\2e7a574e59243a21dde3489883cc81c0\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\pobor\.gradle\caches\8.13\transforms\b18e54bb94a71911de11a59911175d02\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\pobor\.gradle\caches\8.13\transforms\b18e54bb94a71911de11a59911175d02\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\pobor\.gradle\caches\8.13\transforms\2fafa018a10df9d28b877324679cbad6\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\pobor\.gradle\caches\8.13\transforms\2fafa018a10df9d28b877324679cbad6\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\pobor\.gradle\caches\8.13\transforms\4c0b6447ef541635cd84858157e7bacf\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\pobor\.gradle\caches\8.13\transforms\4c0b6447ef541635cd84858157e7bacf\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] C:\Users\pobor\.gradle\caches\8.13\transforms\7a85a430af973ada9a9f88ddf7d98092\transformed\exifinterface-1.3.7\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] C:\Users\pobor\.gradle\caches\8.13\transforms\7a85a430af973ada9a9f88ddf7d98092\transformed\exifinterface-1.3.7\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\pobor\.gradle\caches\8.13\transforms\c5885dc6874c279f9e21f1dd2c07b48f\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\pobor\.gradle\caches\8.13\transforms\c5885dc6874c279f9e21f1dd2c07b48f\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\pobor\.gradle\caches\8.13\transforms\4cff605e91dec7a109e190db6723c2f1\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\pobor\.gradle\caches\8.13\transforms\4cff605e91dec7a109e190db6723c2f1\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\87c0ba5fe6beb96feb28f06fa9c5049d\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\f5aa8666112245abad987e26f9d142e7\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\f5aa8666112245abad987e26f9d142e7\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\pobor\.gradle\caches\8.13\transforms\b18e54bb94a71911de11a59911175d02\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\pobor\.gradle\caches\8.13\transforms\b18e54bb94a71911de11a59911175d02\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\87c0ba5fe6beb96feb28f06fa9c5049d\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\87c0ba5fe6beb96feb28f06fa9c5049d\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\87c0ba5fe6beb96feb28f06fa9c5049d\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\87c0ba5fe6beb96feb28f06fa9c5049d\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\87c0ba5fe6beb96feb28f06fa9c5049d\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\87c0ba5fe6beb96feb28f06fa9c5049d\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pobor\.gradle\caches\8.13\transforms\87c0ba5fe6beb96feb28f06fa9c5049d\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\f5aa8666112245abad987e26f9d142e7\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\f5aa8666112245abad987e26f9d142e7\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\pobor\.gradle\caches\8.13\transforms\f5aa8666112245abad987e26f9d142e7\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\9bae697888a71377e443d811872616f7\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\9bae697888a71377e443d811872616f7\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\pobor\.gradle\caches\8.13\transforms\9bae697888a71377e443d811872616f7\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+permission#com.nearserver.app.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+uses-permission#com.nearserver.app.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\pobor\.gradle\caches\8.13\transforms\adb725cad70d34b45eedf11866a342d0\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pobor\.gradle\caches\8.13\transforms\e5efb904aa2e2d6c82d9ed2fbbc49e7f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92

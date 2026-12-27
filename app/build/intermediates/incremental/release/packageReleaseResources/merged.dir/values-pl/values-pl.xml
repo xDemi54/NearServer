@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_stop">Wyłącz</string>
+    <string name="request_channel_desc">Powiadomienia o urządzeniach oczekujących na zatwierdzenie.</string>
+    <string name="request_channel_name">Prośby o dostęp</string>
+    <string name="request_notification_title">Prośba o dostęp</string>
+    <string name="server_channel_desc">Powiadomienie utrzymujące serwer multimedialny w tle.</string>
+    <string name="server_channel_name">Serwer NearServer</string>
+    <string name="server_notification_running">Serwer aktywny</string>
+    <string name="server_notification_stopped">Serwer zatrzymany</string>
+    <string name="server_timeout_text">Serwer wyłączony po limicie czasu systemu. Uruchom ponownie w aplikacji.</string>
+    <string name="tab_dashboard">Serwer</string>
+    <string name="tab_files">Pliki</string>
+    <string name="tab_media">Media &amp; Cast</string>
+    <string name="tab_tv">TV Control</string>
+</resources>

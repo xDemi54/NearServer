@@ -1,0 +1,8 @@
+com.nearserver.app-resValues-0 C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\build\generated\res\resValues\release
+com.nearserver.app-updated_navigation_xml-1 C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\build\generated\updated_navigation_xml\release
+com.nearserver.app-packageReleaseResources-2 C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.nearserver.app-packageReleaseResources-3 C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.nearserver.app-merged-not-compiled-resources-4 C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\build\intermediates\merged-not-compiled-resources\release
+com.nearserver.app-release-5 C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.nearserver.app-main-6 C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\main\res
+com.nearserver.app-release-7 C:\Users\pobor\OneDrive\Dokumenty\NearServer\Android\app\src\release\res

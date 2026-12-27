@@ -3,14 +3,9 @@
 Local (LAN/Wi-Fi) media server, file manager, and Smart TV remote for Android.
 Streaming engine codename: **LocalStream**. 100% offline — no cloud, no registration.
 
-> **Status: Stage 1 / 5 — Foundation + Streaming Server.**
-> This stage provides a working app skeleton and a fully functional HTTP streaming
-> server module. The remaining modules (file manager, casting, remote + ADB) have
-> their architecture and placeholder screens ready — see `ARCHITEKTURA.md` for the plan.
-
 ---
 
-## What already works (Stage 1)
+## What already works
 
 - **Built-in HTTP server** (NanoHTTPD) listening on `0.0.0.0:8080`.
 - **`Range` header support** → `206 Partial Content` responses, enabling video/audio
